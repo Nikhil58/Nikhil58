@@ -9,11 +9,13 @@
       "role": "Design Developer · Founder, Digital5ive",
       "tagline": [
         "I design & build brands, websites, social campaigns and AI workflows.",
-        "M.Tech, AI & Data Science · Hyderabad studio for colleges, schools and businesses."
+        "M.Tech, AI & Data Science · studio in Hyderabad."
       ],
       "chips": ["UI/UX Design", "Branding", "Web Design", "AI Automation"],
       "status": "open to collaboration · Hyderabad, IN",
-      "codeLanguage": "python"
+      "codeLanguage": "python",
+      "codeFile": "nikhil.py",
+      "code": "nikhil = DesignDeveloper(\n    studio=\"Digital5ive\",\n    based_in=\"Hyderabad, IN\",\n    designs=[\"brands\", \"websites\", \"campaigns\"],\n    automates=[\"workflows\", \"AI agents\"],\n    tools=[\"Figma\", \"Adobe CC\", \"React\"],\n)\nnikhil.ship()"
     },
     "socials": {
       "links": {
