@@ -46,12 +46,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-light.svg" alt="GitHub stats: 7 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 6 past year, All-time: 27 since 2019, Best week: 7 in 7 days, On GitHub: 7 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-light.svg" alt="GitHub stats: 8 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 7 past year, All-time: 28 since 2019, Best week: 8 in 7 days, On GitHub: 7 years." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-light.svg" alt="3D contribution landscape: 7 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-light.svg" alt="3D contribution landscape: 8 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
