@@ -1,0 +1,39 @@
+{
+  // Aurora theme, re-coloured with the nikhilpilli.in brand orange (#E87A00 → #FF9A2E).
+  "theme": "aurora",
+  "darkColors": { "accentA": "#E87A00", "accentB": "#FF9A2E" },
+  "lightColors": { "accentA": "#E06C00", "accentB": "#9A3F00" },
+  "options": {
+    "hero": {
+      "name": "Pilli Nikhil",
+      "role": "Design Developer · Founder, Digital5ive",
+      "tagline": [
+        "I design & build brands, websites, social campaigns and AI workflows.",
+        "M.Tech, AI & Data Science · Hyderabad studio for colleges, schools and businesses."
+      ],
+      "chips": ["UI/UX Design", "Branding", "Web Design", "AI Automation"],
+      "status": "open to collaboration · Hyderabad, IN",
+      "codeLanguage": "python"
+    },
+    "socials": {
+      "links": {
+        "linkedin": "pillinikhil",
+        "behance": "nikhilchintu3",
+        "website": "nikhilpilli.in",
+        "custom": [{ "label": "Digital5ive", "url": "https://digital5ive.com" }]
+      }
+    },
+    "stack": {
+      "icons": [
+        "figma:Figma",
+        "adobephotoshop:Photoshop",
+        "adobeillustrator:Illustrator",
+        "adobepremierepro:Premiere Pro",
+        "adobeaftereffects:After Effects",
+        "wordpress:WordPress",
+        "react:React",
+        "python:Python"
+      ]
+    }
+  }
+}
