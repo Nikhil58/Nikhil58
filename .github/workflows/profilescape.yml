@@ -1,0 +1,23 @@
+name: Profilescape
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # every day at 03:00 UTC (08:30 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: chethandvg/profilescape@v1
+        with:
+          cards: hero,socials,stats,3d,languages,repos,stack
+          theme: aurora
+          readme: README.md
+          config: .github/profilescape.json
+          # Optional: include private contributions (fine-grained PAT saved as a repo secret).
+          # token: ${{ secrets.PROFILESCAPE_TOKEN }}
