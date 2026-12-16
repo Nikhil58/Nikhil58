@@ -15,7 +15,7 @@
       "status": "open to collaboration · Hyderabad, IN",
       "codeLanguage": "python",
       "codeFile": "nikhil.py",
-      "code": "nikhil = DesignDeveloper(\n    studio=\"Digital5ive\",\n    based_in=\"Hyderabad, IN\",\n    designs=[\"brands\", \"websites\", \"campaigns\"],\n    automates=[\"workflows\", \"AI agents\"],\n    tools=[\"Figma\", \"Adobe CC\", \"React\"],\n)\nnikhil.ship()"
+      "code": "nikhil = DesignDeveloper(\n    studio=\"Digital5ive\",\n    based_in=\"Hyderabad, IN\",\n    designs=[\"brands\", \"web\", \"social\"],\n    automates=[\"workflows\", \"AI agents\"],\n    tools=[\"Figma\", \"Adobe CC\", \"React\"],\n)\nnikhil.ship()"
     },
     "socials": {
       "links": {
