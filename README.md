@@ -46,18 +46,39 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-light.svg" alt="GitHub stats: 8 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 7 past year, All-time: 28 since 2019, Best week: 8 in 7 days, On GitHub: 7 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/stats-light.svg" alt="GitHub stats: 34 contributions in the last 12 months. Current streak: 1 day, Longest streak: 2 days, Commits: 31 past year, All-time: 57 since 2019, Best week: 34 in 7 days, On GitHub: 7 years." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-light.svg" alt="3D contribution landscape: 8 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/3d-light.svg" alt="3D contribution landscape: 34 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-light.svg" alt="Most used languages (by commits): Jupyter Notebook 92.8%, Java 4.0%, Python 3.2%" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-light.svg" alt="Most used languages (by commits): HTML 74.1%, TypeScript 25.8%, JavaScript 0.1%" width="100%" />
 </picture>
+
+<table>
+  <tr>
+    <td width="50%">
+<a href="https://github.com/Nikhil58/nikhilpilli.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-nikhilpilli-in-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-nikhilpilli-in-light.svg" alt="nikhilpilli.in: My portfolio site: UI/UX, branding, websites, social campaigns and AI automation. Hand-built HTML, CSS and JS." width="100%" />
+</picture>
+</a>
+    </td>
+    <td width="50%">
+<a href="https://github.com/Nikhil58/digital5ive-workspace">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-digital5ive-workspace-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-digital5ive-workspace-light.svg" alt="digital5ive-workspace: Project dashboard I built to run Digital5ive: Kanban board, schedule, monthly reports, notes and team admin. React, Vite, Tailwind, Firebase." width="100%" />
+</picture>
+</a>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -74,27 +95,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-face-recognition-kavach-dark.svg" />
   <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-face-recognition-kavach-light.svg" alt="face_recognition-_kavach: face_recognition model for kavach Hackathon" width="100%" />
-</picture>
-</a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%">
-<a href="https://github.com/Nikhil58/StudentManagementSystem-MENU_BASED">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-studentmanagementsystem-menu-based-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-studentmanagementsystem-menu-based-light.svg" alt="StudentManagementSystem-MENU_BASED: Student management system menu based(No UI) with database connected through MySQL Small test project" width="100%" />
-</picture>
-</a>
-    </td>
-    <td width="50%">
-<a href="https://github.com/Nikhil58/ML_Programs">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-ml-programs-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/repo-nikhil58-ml-programs-light.svg" alt="ML_Programs" width="100%" />
 </picture>
 </a>
     </td>
