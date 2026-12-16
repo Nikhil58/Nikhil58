@@ -1,16 +1,13 @@
-## Hi there 👋
+<!-- profilescape:start -->
+<!-- profilescape:end -->
 
-<!--
-**Nikhil58/Nikhil58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Nikhil 👋
 
-Here are some ideas to get you started:
+Design developer and founder of **[Digital5ive](https://digital5ive.com)**, a Hyderabad studio for branding, websites, social media, SEO and AI automation. I design the brand, build the site, and automate the repetitive work around it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎨 **Design** — brand identities, event branding, social campaigns and print ([Behance](https://www.behance.net/nikhilchintu3))
+- 🌐 **Web** — I manage [spechyd.ac.in](https://spechyd.ac.in) and its sub-sites, and build sites like [vishwanathinteriors.com](https://vishwanathinteriors.com)
+- 🤖 **AI & automation** — I run my projects on [Digital5ive Workspace](https://workspace.digital5ive.com), a tool I built, and I'm building a platform of coordinated AI agents
+- 🎓 M.Tech in AI & Data Science · B.Tech in AI & ML · IEEE paper on blockchain KYC (ARIIA 2024)
+
+Portfolio: **[nikhilpilli.in](https://nikhilpilli.in)** · LinkedIn: **[pillinikhil](https://www.linkedin.com/in/pillinikhil)**
