@@ -19,5 +19,6 @@ jobs:
           theme: aurora
           readme: README.md
           config: .github/profilescape.json
+          repos: Number_Plate_Recognition,face_recognition-_kavach,StudentManagementSystem-MENU_BASED,ML_Programs
           # Optional: include private contributions (fine-grained PAT saved as a repo secret).
           # token: ${{ secrets.PROFILESCAPE_TOKEN }}
