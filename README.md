@@ -56,7 +56,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-light.svg" alt="Most used languages (by commits): HTML 74.1%, TypeScript 25.8%, JavaScript 0.1%" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nikhil58/Nikhil58/profilescape-output/languages-light.svg" alt="Most used languages (by commits): HTML 35.6%, CSS 22.6%, JavaScript 22.5%, TypeScript 19.3%" width="100%" />
 </picture>
 
 <table>
